@@ -1,0 +1,6 @@
+{
+  "name": "Montage Liquor",
+  "description": "Luxury Wines & Timeless Experiences. High-end product showcase, wine club representation, events, and elegant collector and seller dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
